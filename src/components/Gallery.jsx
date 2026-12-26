@@ -49,7 +49,7 @@ export default function Gallery({ t, tr }) {
       <div className="videos">
         {videos.map((v, i) => (
           <figure key={i}>
-            {v.src ? <video src={v.src} controls preload="metadata" playsInline />
+            {v.src ? <video src={v.src} poster={v.poster || undefined} controls preload="metadata" playsInline />
               : youtubeId(v.youtube) ? <iframe src={`https://www.youtube-nocookie.com/embed/${youtubeId(v.youtube)}`} title={tr(v.title)} allow="fullscreen; encrypted-media" />
                 : <div className="vph"><span className="play" aria-hidden="true" /><small>{t.videoSoon}</small></div>}
             <figcaption>{tr(v.title)}</figcaption>

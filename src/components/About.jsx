@@ -1,6 +1,6 @@
 import React from 'react';
 import Media from './Media';
-import { config, timeline } from '../data/content';
+import { config, timeline, profiles } from '../data/content';
 
 export default function About({ t, tr }) {
   return (
@@ -17,6 +17,10 @@ export default function About({ t, tr }) {
             ))}
           </ol>
         </div>
+      </div>
+      <h3 className="vt">{t.rolesTitle}</h3>
+      <div className="role-grid">
+        {profiles.map((r) => <div key={r.title.en} className="role"><h4>{tr(r.title)}</h4><p>{tr(r.text)}</p></div>)}
       </div>
     </section>
   );

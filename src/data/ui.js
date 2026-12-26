@@ -1,6 +1,12 @@
 export const ui = {
   en: {
-    nav: { about: 'About', model: 'Modeling', gallery: 'Gallery', training: 'Training', nutrition: 'Nutrition', services: 'Coaching', contact: 'Contact' },
+    nav: { about: 'About', model: 'Modeling', gallery: 'Gallery', training: 'Training', nutrition: 'Nutrition', services: 'Coaching', blog: 'Blog', collab: 'Collaborate', contact: 'Contact' },
+    rolesTitle: 'What I do',
+    blogTitle: 'Blog', blogSub: 'Training, competition and life behind the scenes.', postSample: 'Sample posts',
+    collabTitle: 'Collaborations', collabSub: 'Open to partnerships, sponsorships and business proposals.',
+    collabWhat: 'What I am open to', collabHow: 'How to propose',
+    collabSteps: ['Who you are and what your brand does', 'What you propose: type of collaboration and goals', 'Dates, place and deliverables', 'Your preferred way to be contacted'],
+    collabCta: 'Send a proposal', mediaKit: 'Download media kit',
     menu: 'Menu', close: 'Close', prev: 'Previous', next: 'Next', top: 'Back to top',
     roles: 'Athlete · Coach · Model',
     tagline: 'Strength built in silence, shown under the lights.',
@@ -21,7 +27,13 @@ export const ui = {
     contactTitle: 'Contact me', contactSub: 'I reply on WhatsApp, Instagram, Telegram or by email.',
   },
   ru: {
-    nav: { about: 'Обо мне', model: 'Модельная работа', gallery: 'Галерея', training: 'Тренировки', nutrition: 'Питание', services: 'Коучинг', contact: 'Контакты' },
+    nav: { about: 'Обо мне', model: 'Модельная работа', gallery: 'Галерея', training: 'Тренировки', nutrition: 'Питание', services: 'Коучинг', blog: 'Блог', collab: 'Сотрудничество', contact: 'Контакты' },
+    rolesTitle: 'Чем я занимаюсь',
+    blogTitle: 'Блог', blogSub: 'Тренировки, соревнования и жизнь за кулисами.', postSample: 'Примеры записей',
+    collabTitle: 'Сотрудничество', collabSub: 'Открыта к партнёрству, спонсорству и деловым предложениям.',
+    collabWhat: 'Что мне интересно', collabHow: 'Как сделать предложение',
+    collabSteps: ['Кто вы и чем занимается ваш бренд', 'Ваше предложение: формат сотрудничества и цели', 'Даты, место и что нужно сделать', 'Как с вами удобнее связаться'],
+    collabCta: 'Отправить предложение', mediaKit: 'Скачать медиакит',
     menu: 'Меню', close: 'Закрыть', prev: 'Назад', next: 'Вперёд', top: 'Наверх',
     roles: 'Спортсменка · Тренер · Модель',
     tagline: 'Сила рождается в тишине и сияет в свете софитов.',

@@ -8,6 +8,8 @@ import Gallery from './components/Gallery';
 import Training from './components/Training';
 import Nutrition from './components/Nutrition';
 import Services from './components/Services';
+import Blog from './components/Blog';
+import Collab from './components/Collab';
 import { config } from './data/content';
 
 const initialLang = () => {
@@ -44,6 +46,8 @@ export default function App() {
         <Training {...p} />
         <Nutrition {...p} />
         <Services {...p} ask={ask} />
+        <Blog {...p} />
+        <Collab {...p} />
       </main>
       <footer id="contact">
         <div className="contact">

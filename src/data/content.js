@@ -10,6 +10,7 @@ export const config = {
   aboutPhoto: '',
   nextShow: '2027-05-15',  // FECHA DE EJEMPLO. Déjala '' para ocultar la cuenta atrás
   // ENLACES DE EJEMPLO: sustituir por los reales
+  mediaKit: '',            // enlace o ruta a su dossier/media kit en PDF (p. ej. "media/media-kit.pdf"). Vacío = el botón no aparece
   email: 'hello@example.com',
   contacts: [
     { name: 'WhatsApp', url: 'https://wa.me/00000000000' },   // número con prefijo, sin + ni espacios
@@ -17,6 +18,31 @@ export const config = {
     { name: 'Telegram', url: 'https://t.me/' },
   ],
 };
+
+// Las cuatro facetas de Barbie
+export const profiles = [
+  { title: { en: 'Professional athlete', ru: 'Профессиональная спортсменка' }, text: { en: 'Competing in bodybuilding, with months of preparation behind every stage appearance.', ru: 'Выступаю в бодибилдинге: за каждым выходом на сцену стоят месяцы подготовки.' } },
+  { title: { en: 'Fitness model', ru: 'Фитнес-модель' }, text: { en: 'Shoots, campaigns and lookbooks for sport and lifestyle brands.', ru: 'Съёмки, кампании и лукбуки для спортивных и лайфстайл-брендов.' } },
+  { title: { en: 'Online trainer', ru: 'Онлайн-тренер' }, text: { en: 'Personal plans, nutrition guidance and weekly check-ins, from anywhere.', ru: 'Личные планы, рекомендации по питанию и еженедельные отчёты из любой точки мира.' } },
+  { title: { en: 'Blogger', ru: 'Блогер' }, text: { en: 'Training, discipline and life behind the scenes, shared with my community.', ru: 'Тренировки, дисциплина и жизнь за кулисами: делюсь этим с моим сообществом.' } },
+];
+
+// BLOG (EJEMPLOS: sustituir). date: AAAA-MM-DD. body: un texto por párrafo.
+export const posts = [
+  { date: '2026-12-20', cat: { en: 'Training', ru: 'Тренировки' }, title: { en: 'How I plan my training week', ru: 'Как я планирую неделю тренировок' }, excerpt: { en: 'Sample post. Replace it with your own text.', ru: 'Пример записи. Замените её своим текстом.' }, body: { en: ['This is a sample post. Write your own article here.', 'Each paragraph is one line in content.js.'], ru: ['Это пример записи. Напишите здесь свою статью.', 'Каждый абзац — это одна строка в content.js.'] } },
+  { date: '2026-12-12', cat: { en: 'Competition', ru: 'Соревнования' }, title: { en: 'Preparing for a show: what changes', ru: 'Подготовка к выступлению: что меняется' }, excerpt: { en: 'Sample post. Replace it with your own text.', ru: 'Пример записи. Замените её своим текстом.' }, body: { en: ['This is a sample post. Write your own article here.'], ru: ['Это пример записи. Напишите здесь свою статью.'] } },
+  { date: '2026-12-03', cat: { en: 'Behind the scenes', ru: 'За кулисами' }, title: { en: 'Behind the scenes of a shoot', ru: 'Как проходит съёмка изнутри' }, excerpt: { en: 'Sample post. Replace it with your own text.', ru: 'Пример записи. Замените её своим текстом.' }, body: { en: ['This is a sample post. Write your own article here.'], ru: ['Это пример записи. Напишите здесь свою статью.'] } },
+];
+
+// COLABORACIONES
+export const collabTypes = [
+  { title: { en: 'Brand partnerships', ru: 'Партнёрство с брендами' }, text: { en: 'Long-term collaborations with sport, nutrition and lifestyle brands.', ru: 'Долгосрочное сотрудничество со спортивными, нутрициологическими и лайфстайл-брендами.' } },
+  { title: { en: 'Sponsorship & ambassador roles', ru: 'Спонсорство и амбассадорство' }, text: { en: 'Representing brands I believe in, on stage and online.', ru: 'Представляю бренды, в которые верю, на сцене и в сети.' } },
+  { title: { en: 'Photo & video shoots', ru: 'Фото- и видеосъёмки' }, text: { en: 'Campaigns, editorials and content for fitness and fashion.', ru: 'Кампании, editorial и контент для фитнеса и моды.' } },
+  { title: { en: 'Events & guest appearances', ru: 'Мероприятия и выступления' }, text: { en: 'Expos, seminars, workshops and posing sessions.', ru: 'Выставки, семинары, мастер-классы и занятия по позированию.' } },
+  { title: { en: 'Media & interviews', ru: 'СМИ и интервью' }, text: { en: 'Articles, podcasts and features about training and competing.', ru: 'Статьи, подкасты и материалы о тренировках и соревнованиях.' } },
+  { title: { en: 'Other business proposals', ru: 'Другие деловые предложения' }, text: { en: 'Have another idea? Tell me about it.', ru: 'Есть другая идея? Расскажите о ней.' } },
+];
 
 export const gallery = [
   { src: '', cat: 'stage', caption: { en: 'On stage', ru: 'На сцене' } },
@@ -29,9 +55,10 @@ export const gallery = [
   { src: '', cat: 'model', caption: { en: 'Portrait', ru: 'Портрет' } },
 ];
 
-// src: archivo .mp4 en public/media/  ·  youtube: enlace al vídeo
+// src: archivo .mp4 en public/media/  ·  youtube: enlace al vídeo  ·  poster: imagen de portada (opcional)
+// El PRIMER vídeo se muestra grande: ponlo ahí (p. ej. la última sesión de entreno del año)
 export const videos = [
-  { src: '', youtube: '', title: { en: 'Posing routine', ru: 'Позировочная программа' } },
+  { src: '', youtube: '', poster: '', title: { en: 'Posing routine', ru: 'Позировочная программа' } },
   { src: '', youtube: '', title: { en: 'Training day', ru: 'День тренировки' } },
   { src: '', youtube: '', title: { en: 'Behind the shoot', ru: 'Со съёмки' } },
 ];

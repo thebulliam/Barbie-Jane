@@ -13,7 +13,7 @@ main{counter-reset:s}
 header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;padding:16px 32px;background:rgba(8,7,6,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .link{background:none;border:0;color:var(--ivory)}
 .logo{font:italic 400 1.45rem var(--display);white-space:nowrap}
-nav{flex:1;display:flex;justify-content:flex-end;gap:26px}
+nav{flex:1;display:flex;justify-content:flex-end;gap:22px}
 nav .link{position:relative;font-size:.84rem;color:var(--smoke);padding:4px 0;transition:color .25s}
 nav .link::after{content:'';position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);transition:width .3s}
 nav .link:hover,nav .link[aria-current=true]{color:var(--ivory)}
@@ -108,7 +108,8 @@ dd{font:300 1.6rem var(--display);color:var(--gold)}
 .tile .media{transition:transform .7s}.tile:hover .media{transform:scale(1.04)}
 .tile>span{position:absolute;left:0;bottom:0;padding:10px 14px;font:italic 300 1.1rem var(--display);background:rgba(8,7,6,.82);border-top:1px solid var(--gold)}
 .vt{margin-top:56px;margin-bottom:18px;font-style:italic}
-.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.videos figure:first-child{grid-column:1/-1}
 .videos video,.videos iframe,.vph{width:100%;aspect-ratio:16/9;border:1px solid var(--line);background:var(--raise)}
 .vph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--smoke);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase}
 .play{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;position:relative}
@@ -158,7 +159,7 @@ footer .copy{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-con
 footer .logo{font-size:1.15rem;color:var(--ivory)}
 footer .link{color:var(--smoke);font-size:.78rem}
 
-@media (max-width:1080px){
+@media (max-width:1200px){
   .burger{display:block;margin-left:auto}.lang{padding-left:16px}
   nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px 32px 16px}
   nav.open{display:flex}nav .link{font-size:1.1rem;text-align:left;padding:12px 0}nav .link::after{display:none}
@@ -182,3 +183,23 @@ footer .link{color:var(--smoke);font-size:.78rem}
 .ph{position:relative;overflow:hidden}
 .tile .ph small,.tarot .ph small{display:none}
 .contact h2::before{display:none}
+
+/* Cuatro facetas */
+.role-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.role{border-top:1px solid var(--gold);padding:18px 0 26px}
+.role h4{font:300 1.5rem var(--display);margin-bottom:6px}
+.role p{color:var(--smoke);font-size:.92rem;margin:0}
+/* Blog */
+.posts{border-top:1px solid var(--line);margin-top:20px}
+.posts details{max-width:none;margin:0}
+.posts summary{display:grid;grid-template-columns:150px 1fr auto;gap:24px;align-items:baseline;font:inherit}
+.meta{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);line-height:1.8}
+.ptitle{display:block;font:300 1.5rem/1.25 var(--display)}
+.posts summary small{display:block;color:var(--smoke);font-size:.88rem;margin-top:4px}
+.post-body{padding:14px 0 6px 174px}
+/* Colaboraciones */
+.collab-types{grid-template-columns:repeat(2,1fr)}
+.steps{margin:14px 0 24px 20px;color:var(--smoke)}
+.steps li{padding:3px 0 3px 6px}
+.steps li::marker{color:var(--gold)}
+@media (max-width:900px){.role-grid,.collab-types{grid-template-columns:1fr}.posts summary{grid-template-columns:1fr auto;gap:6px 16px}.meta{grid-column:1/-1}.post-body{padding-left:0}}
